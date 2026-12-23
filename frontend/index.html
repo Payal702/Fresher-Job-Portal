@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshStart | Jobs for Freshers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">Fresh<span>Start</span></a>
+    <nav><a href="#jobs">Find Jobs</a><a href="#post-job">For Employers</a></nav>
+    <button class="outline" id="loginBtn">Candidate Login</button>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR CAREER STARTS HERE</p>
+      <h1>Find your first job.<br><span>Build your future.</span></h1>
+      <p class="sub">Internships and entry-level opportunities made for fresh graduates.</p>
+      <form id="searchForm" class="search">
+        <input id="keyword" placeholder="Job title, skill or company">
+        <input id="location" placeholder="City (e.g. Bengaluru)">
+        <button type="submit">Search jobs</button>
+      </form>
+      <div class="stats"><div><b>Entry-level</b><small>Roles for freshers</small></div><div><b>Internships</b><small>Learn while you work</small></div><div><b>Simple</b><small>Easy applications</small></div></div>
+    </section>
+
+    <section id="jobs" class="section">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORE OPPORTUNITIES</p><h2>Latest jobs for you</h2></div><button class="text-btn" id="showAll">View all jobs →</button></div>
+      <div id="message" class="message">Loading jobs…</div>
+      <div id="jobList" class="job-grid"></div>
+    </section>
+
+    <section id="post-job" class="section employer">
+      <div><p class="eyebrow">FOR EMPLOYERS</p><h2>Looking for fresh talent?</h2><p>Share an entry-level opportunity with candidates starting their careers.</p></div>
+      <form id="jobForm" class="job-form">
+        <input name="title" placeholder="Job title" required>
+        <input name="company" placeholder="Company name" required>
+        <input name="location" placeholder="Location" required>
+        <input name="type" placeholder="Job type (Full-time / Internship)" required>
+        <input name="salary" placeholder="Salary (e.g. 3-4 LPA)">
+        <textarea name="description" placeholder="Job description" required></textarea>
+        <button type="submit">Post a demo job</button>
+        <small>Demo project: posting is open without employer authentication.</small>
+      </form>
+    </section>
+  </main>
+  <footer>© 2026 FreshStart Job Portal · Built as a fresher full-stack project</footer>
+
+  <dialog id="applyDialog">
+    <form method="dialog" class="dialog-close"><button aria-label="Close">×</button></form>
+    <h2>Apply for this job</h2>
+    <form id="applyForm">
+      <input name="candidateName" placeholder="Your full name" required>
+      <input name="email" type="email" placeholder="Email address" required>
+      <input name="phone" placeholder="Phone number">
+      <input name="resumeUrl" type="url" placeholder="Resume link (Google Drive / portfolio)">
+      <button type="submit">Submit application</button>
+    </form>
+    <p class="hint">Use a shareable resume link. This demo stores the application in MySQL.</p>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

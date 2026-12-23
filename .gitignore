@@ -1,0 +1,11 @@
+# Java / Maven
+backend/target/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
